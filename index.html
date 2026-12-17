@@ -1,143 +1,91 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hi" class="dark">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Goutam Jha</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gautam Jha | Official Telegram Channel</title>
 
-<style>
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family:Arial,sans-serif;
-}
+    <!-- ============================================================
+    ============================================================ -->
+    <!--
+    <script>
+      !function(f,b,e,v,n,t,s)
+      {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+      n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src=v;s=b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t,s)}(window, document,'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+      fbq('init', 'YOUR_PIXEL_ID');
+      fbq('track', 'PageView');
+    </script>
+    <noscript>
+      <img height="1" width="1" style="display:none"
+           src="https://www.facebook.com/tr?id=YOUR_PIXEL_ID&ev=PageView&noscript=1"/>
+    </noscript>
+    -->
 
-body{
-background:linear-gradient(145deg,#020817,#071a34,#03101f);
-color:#fff;
-min-height:100vh;
-display:flex;
-align-items:center;
-justify-content:center;
-padding:15px;
-}
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Noto Sans Devanagari"', 'Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        tg: {
+                            light: '#37aee2',
+                            DEFAULT: '#229ED9',
+                            dark: '#1b7fae',
+                            glow: '#0088cc'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
 
-.card{
-width:100%;
-max-width:390px;
-background:linear-gradient(160deg,#102544,#071426);
-border:1px solid #168bff;
-border-radius:24px;
-padding:25px 20px;
-text-align:center;
-box-shadow:0 0 35px rgba(0,119,255,.18);
-}
+    <!-- Google Fonts: Noto Sans Devanagari + Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-.profile-wrap{
-width:150px;
-height:150px;
-padding:4px;
-margin:auto;
-border-radius:50%;
-background:linear-gradient(135deg,#00c6ff,#0072ff);
-box-shadow:0 0 25px rgba(0,140,255,.35);
-}
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
-.profile{
-width:100%;
-height:100%;
-object-fit:cover;
-border-radius:50%;
-border:4px solid #071426;
-}
-
-.badge{
-display:inline-block;
-margin-top:18px;
-padding:8px 12px;
-border-radius:50px;
-background:#0b2340;
-border:1px solid #258fff;
-color:#8bdcff;
-font-size:10px;
-letter-spacing:1.8px;
-}
-
-h1{
-margin:15px 0 8px;
-font-size:29px;
-font-weight:800;
-background:linear-gradient(90deg,#fff,#7bd5ff);
--webkit-background-clip:text;
--webkit-text-fill-color:transparent;
-}
-
-.subtitle{
-color:#c5d9ef;
-font-size:14px;
-line-height:1.6;
-}
-
-.line{
-width:55px;
-height:3px;
-background:#18b8ff;
-border-radius:5px;
-margin:18px auto;
-box-shadow:0 0 10px #18b8ff;
-}
-
-.info{
-background:rgba(255,255,255,.04);
-border:1px solid rgba(80,160,255,.2);
-border-radius:13px;
-padding:14px;
-text-align:left;
-color:#eaf5ff;
-font-size:14px;
-line-height:1.8;
-}
-
-.join{
-display:block;
-text-decoration:none;
-margin-top:22px;
-padding:17px;
-background:linear-gradient(90deg,#006aff,#00c6ff);
-border-radius:13px;
-color:white;
-font-size:17px;
-font-weight:bold;
-box-shadow:0 5px 20px rgba(0,140,255,.25);
-animation:pulse 2s infinite;
-}
-
-@keyframes pulse{
-0%{box-shadow:0 0 0 0 rgba(0,150,255,.4)}
-70%{box-shadow:0 0 15px 4px rgba(0,150,255,.1)}
-100%{box-shadow:0 0 0 0 rgba(0,150,255,0)}
-}
-
-.join2{
-display:block;
-text-decoration:none;
-margin-top:12px;
-padding:14px;
-border:1px solid #168bff;
-border-radius:13px;
-color:#8bdcff;
-font-weight:bold;
-font-size:14px;
-}
-
-.disclaimer{
-margin-top:18px;
-color:#8fa9c5;
-font-size:10px;
-line-height:1.7;
-}
-</style>
+    <style>
+        /* Telegram Glowing Pulse Animation for High-Converting CTA */
+        @keyframes tgPulse {
+            0% {
+                box-shadow: 0 0 0 0 rgba(34, 158, 217, 0.75);
+                transform: scale(1);
+            }
+            50% {
+                box-shadow: 0 0 28px 8px rgba(34, 158, 217, 0.45);
+                transform: scale(1.025);
+            }
+            100% {
+                box-shadow: 0 0 0 0 rgba(34, 158, 217, 0);
+                transform: scale(1);
+            }
+        }
+        .btn-tg-glow {
+            animation: tgPulse 2.2s infinite ease-in-out;
+        }
+        .btn-tg-glow:hover {
+            animation: none;
+            transform: scale(1.03);
+            box-shadow: 0 0 32px 6px rgba(34, 158, 217, 0.65);
+        }
+        /* Subtle animated background glow */
+        .bg-radial-tg {
+            background: radial-gradient(circle at 50% 0%, rgba(34, 158, 217, 0.22) 0%, rgba(15, 23, 42, 0) 65%);
+        }
+    </style>
 </head>
 <!-- Meta Pixel Code -->
 <script>
@@ -149,53 +97,188 @@ n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];
 s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1412622634050808');
+fbq('init', '4627302657559113');
 fbq('track', 'PageView');
 </script>
 <noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1412622634050808&ev=PageView&noscript=1"
+src="https://www.facebook.com/tr?id=4627302657559113&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
-<body>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased min-h-screen flex flex-col justify-between pb-24 sm:pb-8 selection:bg-tg selection:text-white">
 
-<div class="card">
+    <!-- ==================== 1. URGENCY / TOP BANNER ==================== -->
+    <div class="w-full bg-gradient-to-r from-amber-500/20 via-tg/25 to-amber-500/20 border-b border-tg/30 py-2.5 px-4 text-center">
+        <p class="text-xs sm:text-sm font-semibold text-amber-300 flex items-center justify-center gap-2">
+            <span class="inline-flex h-2 w-2 rounded-full bg-red-500 animate-ping"></span>
+            <span>सीमित समय के लिए बिल्कुल FREE Entry!</span>
+            <span class="bg-slate-900/90 text-white px-2 py-0.5 rounded-md font-mono text-xs border border-amber-400/40" id="countdown-timer">14:59</span>
+        </p>
+    </div>
 
-<div class="profile-wrap">
-<img
-src="https://i.ibb.co/9m0kdLDv/IMG-9911f426-2d75-4889-bab4-6e433c753244.jpg"
-class="profile"
-alt="Goutam Jha">
-</div>
+    <!-- ==================== MAIN SINGLE-PAGE CONTAINER ==================== -->
+    <main class="relative flex-grow flex items-center justify-center px-4 py-8 sm:py-12 bg-radial-tg overflow-hidden">
+        <!-- Decorative Ambient Blur -->
+        <div class="absolute top-10 left-1/2 -translate-x-1/2 w-80 h-80 bg-tg/15 rounded-full blur-3xl pointer-events-none"></div>
 
-<div class="badge">OFFICIAL TELEGRAM COMMUNITY</div>
+        <div class="relative z-10 w-full max-w-md mx-auto">
 
-<h1>GOUTAM JHA</h1>
+            <!-- MAIN CONVERSION CARD -->
+            <div class="bg-slate-900/80 backdrop-blur-xl border border-slate-800 rounded-3xl p-6 sm:p-8 shadow-2xl shadow-black/60 text-center">
 
-<p class="subtitle">
-Stock Market Insights<br>
-Market Research & Educational Updates
-</p>
+                <!-- Profile Avatar & Verified Badge -->
+                <div class="relative inline-block mb-5">
+                    <div class="w-28 h-28 sm:w-32 sm:h-32 rounded-full p-1 bg-gradient-to-tr from-tg-dark via-tg-light to-cyan-300 shadow-lg shadow-tg/30 mx-auto">
+                        <img 
+                            src="https://placehold.co/300x300/0f172a/37aee2?text=GJ" 
+                            onerror="this.src='https://placehold.co/300x300/0f172a/ffffff?text=Gautam+Jha'"
+                            alt="Gautam Jha Official" 
+                            class="w-full h-full object-cover rounded-full border-2 border-slate-950"
+                        >
+                    </div>
+                    <!-- Verified Blue Tick -->
+                    <span title="Verified Official Channel" class="absolute bottom-1 right-1 w-8 h-8 rounded-full bg-tg text-white flex items-center justify-center border-2 border-slate-900 shadow-md">
+                        <i class="fa-solid fa-check text-sm"></i>
+                    </span>
+                </div>
 
-<div class="line"></div>
+                <!-- Channel Name & Official Tag -->
+                <div class="mb-3">
+                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-tg/15 border border-tg/30 text-tg-light text-xs font-semibold uppercase tracking-wider mb-2">
+                        <i class="fa-brands fa-telegram text-sm"></i> Official Telegram Channel
+                    </span>
+                    <h1 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
+                        Gautam Jha
+                    </h1>
+                </div>
 
-<div class="info">
-📈 Stock Market Insights<br>
-📊 Market Trends & Analysis<br>
-💹 Financial Market Updates<br>
-📚 Educational Market Content
-</div>
+                <!-- Compelling Headline & Subtitle -->
+                <h2 class="text-lg sm:text-xl font-bold text-slate-100 leading-snug mb-2">
+                    रोज़ाना पाएँ Exclusive Updates, Smart Tips &amp; Live Guidance!
+                </h2>
+                <p class="text-sm text-slate-400 leading-relaxed mb-5">
+                    हज़ारों लोगों की तरह आप भी सही जानकारी और डेली अपडेट्स के लिए आज ही हमारा ऑफिशियल Telegram ग्रुप जॉइन करें।
+                </p>
 
-<a href="https://telegram.me/+Yv1C1jWXpBM1ODU1" class="join">
-JOIN TELEGRAM CHANNEL
-</a>
+                <!-- Social Proof Pill -->
+                <div class="inline-flex items-center justify-center gap-2.5 bg-slate-800/80 border border-slate-700/80 rounded-2xl px-4 py-2 mb-6">
+                    <div class="flex -space-x-2">
+                        <span class="w-6 h-6 rounded-full bg-indigo-500 border border-slate-900 flex items-center justify-center text-[10px] font-bold">R</span>
+                        <span class="w-6 h-6 rounded-full bg-emerald-500 border border-slate-900 flex items-center justify-center text-[10px] font-bold">A</span>
+                        <span class="w-6 h-6 rounded-full bg-amber-500 border border-slate-900 flex items-center justify-center text-[10px] font-bold">S</span>
+                    </div>
+                    <p class="text-xs sm:text-sm font-semibold text-slate-200">
+                        <span class="text-emerald-400 font-bold">10,000+</span> Members Already Joined
+                    </p>
+                </div>
 
-<a href="https://telegram.me/+Yv1C1jWXpBM1ODU1" class="join2">
-EXPLORE OUR COMMUNITY
-</a>
+                <!-- ============================================================
+                     PRIMARY TELEGRAM CTA BUTTON
+                     नीचे href="https://t.me/your_channel_name" की जगह
+                     अपना असली Telegram Channel लिंक डालें!
+                ============================================================ -->
+                <a 
+                    href="https://t.me/+_e6ZolBcUZA5ZDk1" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    onclick="if(typeof fbq === 'function'){ fbq('track', 'Lead'); }"
+                    class="btn-tg-glow w-full flex items-center justify-center gap-3 py-4 px-6 rounded-2xl bg-gradient-to-r from-tg-dark via-tg to-tg-light text-white font-bold text-lg shadow-xl transition-all duration-200 cursor-pointer"
+                >
+                    <i class="fa-brands fa-telegram text-2xl"></i>
+                    <span>अभी Telegram जॉइन करें</span>
+                </a>
 
-<div class="disclaimer">
-</div>
+                <p class="mt-3 text-xs text-slate-500 flex items-center justify-center gap-1.5">
+                    <i class="fa-solid fa-shield-halved text-emerald-500"></i> 100% Free &amp; Instant Access • No Spam
+                </p>
 
-</div>
+                <!-- Divider -->
+                <div class="my-7 border-t border-slate-800"></div>
+
+                <!-- ==================== 3-POINT BENEFITS SECTION ==================== -->
+                <div class="text-left space-y-3.5">
+                    <p class="text-xs font-bold uppercase tracking-widest text-slate-400 text-center mb-4">
+                        Telegram चैनल में आपको क्या मिलेगा?
+                    </p>
+
+                    <!-- Benefit 1 -->
+                    <div class="flex items-start gap-3.5 p-3.5 rounded-2xl bg-slate-800/50 border border-slate-700/50">
+                        <div class="w-9 h-9 rounded-xl bg-tg/20 text-tg-light flex items-center justify-center shrink-0 mt-0.5">
+                            <i class="fa-solid fa-bolt text-base"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-sm font-bold text-white">सबसे तेज़ Daily Updates</h3>
+                            <p class="text-xs text-slate-400 mt-0.5">हर ज़रूरी अपडेट और जानकारी सीधे आपके फोन पर, बिना किसी देरी के।</p>
+                        </div>
+                    </div>
+
+                    <!-- Benefit 2 -->
+                    <div class="flex items-start gap-3.5 p-3.5 rounded-2xl bg-slate-800/50 border border-slate-700/50">
+                        <div class="w-9 h-9 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0 mt-0.5">
+                            <i class="fa-solid fa-gem text-base"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-sm font-bold text-white">Exclusive Free Content</h3>
+                            <p class="text-xs text-slate-400 mt-0.5">ऐसे स्पेशल टिप्स और रिसोर्सेज़ जो सिर्फ Telegram मेंबर्स के लिए हैं।</p>
+                        </div>
+                    </div>
+
+                    <!-- Benefit 3 -->
+                    <div class="flex items-start gap-3.5 p-3.5 rounded-2xl bg-slate-800/50 border border-slate-700/50">
+                        <div class="w-9 h-9 rounded-xl bg-purple-500/20 text-purple-400 flex items-center justify-center shrink-0 mt-0.5">
+                            <i class="fa-solid fa-users text-base"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-sm font-bold text-white">Trusted Community Support</h3>
+                            <p class="text-xs text-slate-400 mt-0.5">10,000+ एक्टिव मेंबर्स के साथ जुड़ें और Gautam Jha से सीधा मार्गदर्शन पाएँ।</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Minimal Disclaimer Footer -->
+            <p class="text-center text-[11px] text-slate-500 mt-6 px-4 leading-relaxed">
+                &copy; <span id="year"></span> Gautam Jha Official. यह पेज केवल Telegram चैनल की जानकारी साझा करने के लिए है।
+            </p>
+        </div>
+    </main>
+
+    <!-- ==================== STICKY MOBILE BOTTOM CTA ==================== -->
+    <div class="sm:hidden fixed bottom-0 left-0 right-0 z-50 bg-slate-950/90 backdrop-blur-lg border-t border-slate-800 p-3 shadow-2xl">
+        <!-- नीचे href="https://t.me/your_channel_name" की जगह अपना असली लिंक डालें -->
+        <a 
+            href="https://t.me/+_e6ZolBcUZA5ZDk1 " 
+            target="_blank" 
+            rel="noopener noreferrer"
+            onclick="if(typeof fbq === 'function'){ fbq('track', 'Lead'); }"
+            class="w-full flex items-center justify-center gap-2.5 py-3.5 px-5 rounded-xl bg-gradient-to-r from-tg-dark via-tg to-tg-light text-white font-bold text-base shadow-lg shadow-tg/40 active:scale-95 transition-transform"
+        >
+            <i class="fa-brands fa-telegram text-xl"></i>
+            <span>Join Telegram Free (10k+ Members)</span>
+        </a>
+    </div>
+
+    <!-- ==================== COUNTDOWN TIMER SCRIPT ==================== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Set current year
+            document.getElementById('year').textContent = new Date().getFullYear();
+
+            // 15-minute urgency countdown timer
+            let totalSeconds = 14 * 60 + 59;
+            const timerEl = document.getElementById('countdown-timer');
+
+            setInterval(() => {
+                if (totalSeconds <= 0) {
+                    totalSeconds = 14 * 60 + 59; // Loop smoothly for evergreen ads
+                }
+                const minutes = Math.floor(totalSeconds / 60);
+                const seconds = totalSeconds % 60;
+                timerEl.textContent = `${String(minutes).padStart(2, '0')}:${String(seconds).padStart(2, '0')}`;
+                totalSeconds--;
+            }, 1000);
+        });
+    </script>
 </body>
 </html>
+```
